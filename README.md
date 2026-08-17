@@ -9,6 +9,8 @@
 Ich verbinde Kunst, Bewegung und Engineering —
 und verwandle starke Ideen in leistungsfähige Web-Lösungen.
 
+[![Leitsatz](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1400&color=86EAFF&center=true&vCenter=true&width=780&height=64&lines=%C2%ABSiebenmal+fallen%2C+achtmal+aufstehen.%C2%BB+%E2%80%94+Konfuzius;Ideen+in+Websites+verwandeln%2C+die+man+sich+merkt.;Den+ersten+Schritt+machen+ist+der+halbe+Weg.)](https://adnanlebenslauf.vercel.app/)
+
 [![Portfolio](https://img.shields.io/badge/Portfolio-3D%20Erlebnis-0b1b26?style=for-the-badge&logo=vercel&logoColor=86eaff)](https://adnanlebenslauf.vercel.app/)
 [![E-Mail](https://img.shields.io/badge/E--Mail-adnan.aydin%40bluewin.ch-0b1b26?style=for-the-badge&logo=maildotru&logoColor=86eaff)](mailto:adnan.aydin@bluewin.ch)
 [![Instagram](https://img.shields.io/badge/Instagram-adnanaydin53-0b1b26?style=for-the-badge&logo=instagram&logoColor=86eaff)](https://www.instagram.com/adnanaydin53/)
