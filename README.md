@@ -54,6 +54,22 @@ WebP-optimierten Bildern.
 </td>
 </tr>
 <tr>
+<td colspan="2" valign="top">
+
+### [Lebenslauf Video 3D](https://lebenslaufvideo3d.vercel.app/)
+
+<a href="https://lebenslaufvideo3d.vercel.app/">
+<img src="assets/lebenslaufvideo3d.png" alt="Lebenslauf Video 3D" />
+</a>
+
+Filmische Portfolio-Variante in Gold und Schwarz — animiertes Telefon-Mockup,
+Laternenlicht-Szene und derselbe Fünf-Sektionen-Aufbau in neuer Bildsprache.
+
+`TypeScript` `React` `Framer Motion` `Vite`
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### [3D Portfolio](https://adnanlebenslauf.vercel.app/)
