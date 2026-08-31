@@ -37,6 +37,23 @@ sauberer Technik darunter.
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+
+### [ADO Design](https://ado-design.vercel.app/)
+
+<a href="https://ado-design.vercel.app/">
+<img src="assets/ado-design.png" alt="ADO Design" />
+</a>
+
+Mobil-optimierter Portfolio-Auftritt mit berührungsgesteuerten Portrait-Effekten
+(TV-Static, Flüssigverzerrung, Lupe), GSAP-ScrollTrigger-Zeitleiste und
+WebP-optimierten Bildern.
+
+`TypeScript` `React` `Framer Motion` `GSAP` `Tailwind` `Vite`
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### [3D Portfolio](https://adnanlebenslauf.vercel.app/)
@@ -161,8 +178,7 @@ Jahren zurück im Web.
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Delixch&show_icons=true&hide_border=true&bg_color=00000000&title_color=86eaff&text_color=c3def0&icon_color=86eaff" alt="GitHub Statistik" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Delixch&layout=compact&hide_border=true&bg_color=00000000&title_color=86eaff&text_color=c3def0" alt="Meistgenutzte Sprachen" />
+[![GitHub-Statistik](https://img.shields.io/badge/GitHub-Delixch-0b1b26?style=for-the-badge&logo=github&logoColor=86eaff)](https://github.com/Delixch?tab=repositories)
 
 </div>
 
